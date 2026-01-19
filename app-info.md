@@ -6,3 +6,4 @@
 - Autor: main
 - Autor: feature/footer
 
+- Repo: Git branches + conflict + CI
