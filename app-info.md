@@ -2,5 +2,7 @@
 
 - Nazwa projektu: GitZadankoRN
 - Technologia: React Native
-- Numer indeksu: DO_UZUPELNIENIA
+- Numer indeksu: 137854
 - Autor: main
+- Autor: feature/footer
+
